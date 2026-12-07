@@ -1,0 +1,14 @@
+# Arquivos gerados e locais (não devem ir para o repositório)
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+local.properties
+captures/
+.cxx/
+.externalNativeBuild/
+.DS_Store
+
+# Configuração do Firebase de cada desenvolvedor (veja "Como executar" no README)
+app/google-services.json
