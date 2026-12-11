@@ -1,6 +1,6 @@
 # EducaTech Interativo
 
-Aplicativo Android para o ensino de Computação, da Informática Básica à programação avançada, em que os cursos são oferecidos por **professores com identidade e formação verificadas**.
+Aplicativo Android de **cursos online gamificados com professores verificados**, começando pela Computação, da Informática Básica à programação avançada. Os cursos são publicados por **professores com identidade e formação verificadas** e liberados aos alunos após curadoria.
 
 Projeto nativo em **Kotlin + Jetpack Compose**, com autenticação e dados em nuvem pelo **Firebase**.
 
@@ -13,7 +13,7 @@ Projeto nativo em **Kotlin + Jetpack Compose**, com autenticação e dados em nu
 
 ## Por que o EducaTech?
 
-Aprender a programar é difícil para o iniciante, e muitos jogos e plataformas de programação pressupõem que a pessoa já saiba programar. Nas plataformas abertas, qualquer pessoa publica um curso; nas de conteúdo próprio, a empresa escolhe quem ensina. O EducaTech propõe um meio-termo: **o professor publica os próprios cursos, mas só depois de ter identidade e formação verificadas**.
+Cursos online oferecem pouca garantia sobre a qualificação de quem ensina. Nas plataformas abertas, qualquer pessoa publica um curso; nas de conteúdo próprio, a empresa escolhe quem ensina. O EducaTech propõe um meio-termo: **o professor publica os próprios cursos, mas só depois de ter identidade e formação verificadas**. A Computação é o primeiro domínio, e o modelo se estende a outras áreas.
 
 ## Funcionalidades
 
